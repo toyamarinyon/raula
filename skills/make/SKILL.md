@@ -20,4 +20,5 @@ Follow the relevant guidance below, then build or revise the artifact. Inspect t
 
 ## Guidance by form
 
+- [Diagram](references/forms/diagram.md) for creating or revising a diagram, including architecture diagrams, workflows, and visual comparisons.
 - [Web application](references/forms/web-application.md) for creating, prototyping, or modifying a Web application.
