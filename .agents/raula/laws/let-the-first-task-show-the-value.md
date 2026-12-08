@@ -10,6 +10,6 @@ Choose one small task that exercises the benefit you described. Show the task an
 
 ## Example
 
-For Raula, ask Make to build a monthly budget view. Look at how the monthly totals are set apart from individual entries. Then ask Make to make the balance easier to spot. Compare the two versions and see whether the balance is easier to find while income and spending remain easy to read. That gives the reader a concrete way to judge the first result and a reason to use the workflow again.
+For Raula, ask Make to build a monthly budget view. Look at how spacing groups the monthly totals and separates them from individual entries. Then ask Make to make the balance easier to find. Compare the two versions. Can you find the balance more quickly while income and spending still read as part of the same group?
 
 Reference: [Chrome DevTools MCP’s first prompt and expected result](https://github.com/ChromeDevTools/chrome-devtools-mcp/#your-first-prompt).
