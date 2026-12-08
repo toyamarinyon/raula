@@ -26,7 +26,7 @@ Offer hypotheses about how the work produces its effects. Consider what is empha
 
 After discussing the work, consult both sources where present:
 
-- Bundled laws in `references/laws/`, relative to this skill. Treat them as read-only during study.
+- Bundled laws in `../make/references/presets/laws/`, relative to this skill. Treat them as read-only during study.
 - Project laws in `.agents/raula/laws/`, relative to the project root. An absent directory is normal.
 
 For each law, check the opening YAML frontmatter before reading its body. An optional `scope` describes when the law applies. Read scoped laws only when their scope matches this study, and consider laws without a scope as general candidates.

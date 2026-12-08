@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "raula",
-      "source": "./raula",
+      "source": "./",
       "description": "Create and modify artifacts with Raula’s Laws of Making and theme presets."
     }
   ]

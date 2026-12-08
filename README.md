@@ -18,10 +18,11 @@ Both put the balance first. Household Ledger also uses Raula’s typography and 
 ## Getting started
 
 - **Claude Code:** Run `/plugin install raula --marketplace toyamarinyon/raula` and invoke `/raula:make`.
-- **Codex:** Run `codex plugin marketplace add toyamarinyon/raula` and `codex plugin add raula@raula-plugins`. Select the Raula Make skill in your project.
+- **Codex:** Run `codex plugin marketplace add toyamarinyon/raula` and `codex plugin add raula@raula-plugins`. Select the Raula Make or Study skill in your project.
 
 ## Skills
 
+- **Study** — Explore how a work achieves its effect and turn what you learn into a reusable law. In Claude Code, invoke `/raula:study`.
 - **Make** — Create or revise an artifact using your project's laws and theme. Try the household budget prompt above.
 
 [MIT License](LICENSE)

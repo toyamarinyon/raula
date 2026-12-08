@@ -8,7 +8,7 @@
       "name": "raula",
       "source": {
         "source": "local",
-        "path": "./raula"
+        "path": "./"
       },
       "policy": {
         "installation": "AVAILABLE",
