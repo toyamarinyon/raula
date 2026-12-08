@@ -55,7 +55,7 @@ writeFileSync(
 
 const marketplace = {
   name: marketplaceName,
-  interface: { displayName: 'Raula Local' },
+  interface: { displayName: 'Raula' },
   plugins: [{
     name: identity.name,
     source: { source: 'local', path: './raula' },

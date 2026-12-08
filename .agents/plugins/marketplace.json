@@ -1,7 +1,7 @@
 {
   "name": "raula-plugins",
   "interface": {
-    "displayName": "Raula Local"
+    "displayName": "Raula"
   },
   "plugins": [
     {
