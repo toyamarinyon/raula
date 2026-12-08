@@ -1,6 +1,7 @@
 ---
 name: make
 description: Create or modify an artifact using the project's creative laws and theme when available. Use for new work, adding features, and revising the design, structure, or behavior of existing work.
+disable-model-invocation: true
 ---
 
 # Make
