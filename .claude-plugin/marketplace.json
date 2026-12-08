@@ -1,0 +1,13 @@
+{
+  "name": "raula-plugins",
+  "owner": {
+    "name": "toyamarinyon"
+  },
+  "plugins": [
+    {
+      "name": "raula",
+      "source": "./raula",
+      "description": "Create and modify artifacts with Raula’s Laws of Making and theme presets."
+    }
+  ]
+}

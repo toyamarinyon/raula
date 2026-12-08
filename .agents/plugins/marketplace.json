@@ -1,0 +1,20 @@
+{
+  "name": "raula-plugins",
+  "interface": {
+    "displayName": "Raula Local"
+  },
+  "plugins": [
+    {
+      "name": "raula",
+      "source": {
+        "source": "local",
+        "path": "./raula"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
