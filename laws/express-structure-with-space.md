@@ -4,7 +4,7 @@ scope: Creating, modifying, or studying a visual layout where spacing can commun
 
 # Express Structure with Space
 
-Decide what readers should read or compare together. Use spacing and alignment to make those relationships visible.
+Start with what readers or users need to do. Identify what they need to read, compare, or use together to complete that task. Group by content type when it supports that relationship. Use spacing and alignment to make the task-relevant relationships visible.
 
 The Gestalt principle of proximity describes a tendency to perceive nearby elements as a group. When otherwise similar elements have unequal gaps, the smaller gaps suggest which elements belong together.
 
