@@ -21,7 +21,7 @@ When a user needs to see the result of an action, trace the action to the result
 
 ## Apply the Laws of Making
 
-Resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the artifact and the available evidence. Where a scope describes making or studying, check whether the same conditions are observable in the artifact under review. Use the applicable laws to assess the effects the audience actually experiences.
+Resolve laws using the [shared law reference](../../laws/law-reference.md). Match each law's scope to the artifact and the available evidence. Where a scope describes making or studying, check whether the same conditions are observable in the artifact under review. Use the applicable laws to assess the effects the audience actually experiences.
 
 If the user supplies review criteria, address them first, including criteria without a corresponding law. Use applicable laws to inform those findings and surface other consequential findings within the requested scope.
 

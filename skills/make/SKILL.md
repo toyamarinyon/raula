@@ -10,9 +10,9 @@ Identify what the artifact should help its audience see, decide, or do. Use the 
 
 ## Project laws and theme
 
-Resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the current task and the existing or planned implementation. Recheck scope if the implementation changes. Apply relevant laws to concrete decisions and transfer the mechanisms in their examples to the current material.
+Resolve laws using the [shared law reference](../../laws/law-reference.md). Match each law's scope to the current task and the existing or planned implementation. Recheck scope if the implementation changes. Apply relevant laws to concrete decisions and transfer the mechanisms in their examples to the current material.
 
-Resolve `.agents/raula/theme/` from the target project root. Use any theme files supplied for the task. On the first Make, copy `color.md` and `typography.md` from `references/presets/theme/` individually when their project counterparts are missing and the user has not supplied alternatives. Tell the user which theme presets you are adding. If the project location is read-only, use the bundled theme presets directly for missing files. Express the theme using the conventions of the chosen form.
+Resolve `.agents/raula/theme/` from the target project root. Use any theme files supplied for the task. On the first Make, copy `color.md` and `typography.md` from the [bundled theme directory](../../theme/) individually when their project counterparts are missing and the user has not supplied alternatives. Tell the user which theme presets you are adding. If the project location is read-only, use the bundled theme presets directly for missing files. Express the theme using the conventions of the chosen form.
 
 Follow the relevant guidance below, then build or revise the artifact. Inspect the result as the audience will experience it. Check the brief, theme, and applicable laws against the actual result. For modifications, also check the existing behavior most affected by the change. If the intended effect is weak or a competing effect gets in the way, revise and check again. Return the artifact and briefly identify one consequential design decision.
 

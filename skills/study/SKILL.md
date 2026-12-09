@@ -24,7 +24,7 @@ Offer hypotheses about how the work produces its effects. Consider what is empha
 
 ## Relate
 
-After discussing the work, resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the study.
+After discussing the work, resolve laws using the [shared law reference](../../laws/law-reference.md). Match each law's scope to the study.
 
 Compare mechanisms and relationships. Look for another manifestation, an extension, a limit or contradiction, a connection between laws, a gap, or a reason to reorganize. Bring these possibilities back into the dialogue. Revisit the work when a law draws attention to something you missed, and reconsider the law when the work exposes its limits. Leave room for findings that resist existing categories.
 

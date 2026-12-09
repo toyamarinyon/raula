@@ -1,6 +1,6 @@
 # Resolve the Laws of Making
 
-Read Law Markdown files from [the bundled directory](laws/) beside this guide and from `.agents/raula/laws/` in the target project root. If the project root is unknown or has no law directory, use the bundled directory.
+Read Law Markdown files next to this guide and from `.agents/raula/laws/` in the target project root. Skip this guide when collecting laws. If the project root is unknown or has no law directory, use the bundled laws.
 
 Resolve laws by filename before checking applicability. For each filename, use the project file when present and the bundled file otherwise. Include any additional laws the user supplies for the task.
 

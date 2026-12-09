@@ -23,7 +23,7 @@ Household Budget uses Raula’s typography preset and its 12-step OKLCH palette 
 
 ## Skills
 
-Study, Make, and Review read project laws from `.agents/raula/laws/` and bundled laws directly from the plugin. When a filename exists in both places, the project law takes precedence. Study saves approved new laws and revisions in the project.
+Study, Make, and Review read project laws from `.agents/raula/laws/` and bundled laws from the plugin’s [`laws/`](laws/) directory. When a filename exists in both places, the project law takes precedence. Study saves approved new laws and revisions in the project.
 
 - **Study** — Explore how a work achieves its effect and turn what you learn into a reusable law. In Claude Code, invoke `/raula:study`.
 - **Make** — Create or revise an artifact using your project's laws and theme. Invoke it explicitly with `$make` in Codex or `/raula:make` in Claude Code.
