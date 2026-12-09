@@ -18,7 +18,7 @@ Household Budget uses Raula’s typography preset and its 12-step OKLCH palette 
 
 ## Getting started
 
-- **Claude Code:** Run `/plugin install raula --marketplace toyamarinyon/raula` and invoke `/raula:make`.
+- **Claude Code:** Run `/plugin marketplace add toyamarinyon/raula`, then `/plugin install raula@raula`. Invoke `/raula:make`.
 - **Codex:** Run `codex plugin marketplace add toyamarinyon/raula` and `codex plugin add raula@raula-plugins`. Select the Raula Make, Study, or Review skill in your project.
 
 ## Skills
