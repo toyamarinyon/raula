@@ -2,7 +2,7 @@
 
 ## Choose the question the diagram answers
 
-Decide on one primary question the reader should be able to answer from the finished diagram. Apply [Express the Main Point Visually](../presets/laws/express-the-main-point-visually.md). Use the project's copy of that law when present and the bundled version when absent, including in projects with an existing law set.
+Decide on one primary question the reader should be able to answer from the finished diagram. Apply Express the Main Point Visually (`express-the-main-point-visually.md`) from the resolved laws.
 
 Choose a composition based on what the reader needs to follow or compare.
 

@@ -10,11 +10,9 @@ Identify what the artifact should help its audience see, decide, or do. Use the 
 
 ## Project laws and theme
 
-Resolve `.agents/raula/laws/` and `.agents/raula/theme/` from the target project root. Use additional laws or theme files supplied for the task as well.
+Resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the current task and the existing or planned implementation. Recheck scope if the implementation changes. Apply relevant laws to concrete decisions and transfer the mechanisms in their examples to the current material.
 
-For the first Make in a project, use the bundled defaults for any missing knowledge. If the project has no Law Markdown files, copy the starter set from `references/presets/laws/` relative to this skill. Copy `color.md` and `typography.md` from `references/presets/theme/` individually when their project counterparts are missing. Treat explicitly supplied laws or theme files as project choices for the corresponding defaults. Tell the user which presets you are adding and use the project copies for the work. Preserve any existing files. If the project location is read-only, use the bundled presets directly for missing knowledge.
-
-Check each law’s opening YAML frontmatter before reading its body. An optional `scope` describes when the law applies. Match it against the current task and the existing or planned implementation. Read only matching scoped laws. Consider laws without a scope as general candidates. Recheck scope if the implementation changes. Apply relevant laws to concrete decisions in the work. Transfer the mechanism of a law's example to the current material. Express the same theme using the conventions of the chosen form.
+Resolve `.agents/raula/theme/` from the target project root. Use any theme files supplied for the task. On the first Make, copy `color.md` and `typography.md` from `references/presets/theme/` individually when their project counterparts are missing and the user has not supplied alternatives. Tell the user which theme presets you are adding. If the project location is read-only, use the bundled theme presets directly for missing files. Express the theme using the conventions of the chosen form.
 
 Follow the relevant guidance below, then build or revise the artifact. Inspect the result as the audience will experience it. Check the brief, theme, and applicable laws against the actual result. For modifications, also check the existing behavior most affected by the change. If the intended effect is weak or a competing effect gets in the way, revise and check again. Return the artifact and briefly identify one consequential design decision.
 

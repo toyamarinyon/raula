@@ -15,9 +15,7 @@ Assess the artifact as its intended audience would encounter it, regardless of h
 
 ## Apply the Laws of Making
 
-Resolve `.agents/raula/laws/` from the target project's root when it is known. Use its Law Markdown files and any laws supplied by the user. If the project has no Law Markdown files or cannot be identified, use the [bundled laws](../make/references/presets/laws/) alongside any supplied laws. Read the laws in place.
-
-Check each law's opening YAML frontmatter before reading its body. Match any `scope` to the artifact and the available evidence. Where a scope describes making or studying, check whether the same conditions are observable in the artifact under review. Consider laws without a scope as general candidates. Use the applicable laws to assess the effects the audience actually experiences.
+Resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the artifact and the available evidence. Where a scope describes making or studying, check whether the same conditions are observable in the artifact under review. Use the applicable laws to assess the effects the audience actually experiences.
 
 If the user supplies review criteria, address them first, including criteria without a corresponding law. Use applicable laws to inform those findings and surface other consequential findings within the requested scope.
 

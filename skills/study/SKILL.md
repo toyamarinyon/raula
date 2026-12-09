@@ -24,14 +24,9 @@ Offer hypotheses about how the work produces its effects. Consider what is empha
 
 ## Relate
 
-After discussing the work, consult both sources where present:
+After discussing the work, resolve laws using the [shared law reference](../../assets/law-reference.md). Match each law's scope to the study.
 
-- Bundled laws in `../make/references/presets/laws/`, relative to this skill. Treat them as read-only during study.
-- Project laws in `.agents/raula/laws/`, relative to the project root. An absent directory is normal.
-
-For each law, check the opening YAML frontmatter before reading its body. An optional `scope` describes when the law applies. Read scoped laws only when their scope matches this study, and consider laws without a scope as general candidates.
-
-Compare mechanisms and relationships. Look for another manifestation, an extension, a limit or contradiction, a connection between laws, a gap, or a reason to reorganize. Bring these possibilities back into the dialogue. Surface meaningful differences between bundled and project laws. Revisit the work when a law draws attention to something you missed, and reconsider the law when the work exposes its limits. Leave room for findings that resist existing categories.
+Compare mechanisms and relationships. Look for another manifestation, an extension, a limit or contradiction, a connection between laws, a gap, or a reason to reorganize. Bring these possibilities back into the dialogue. Revisit the work when a law draws attention to something you missed, and reconsider the law when the work exposes its limits. Leave room for findings that resist existing categories.
 
 ## Edit
 
@@ -58,6 +53,6 @@ Use the operations as an editorial vocabulary and adapt them to the finding. Whe
 
 When the conversation has done enough, share what became clearer and close the study. A change proposal should name the operation, explain the reasoning, identify the destination files, and show the wording or structural changes. Discuss and revise it with the user.
 
-Apply only the changes the user explicitly approves. Write approved law changes in the project's `.agents/raula/laws/`, creating it only when needed. If the user wants the insight retained separately, agree on its destination and wording before writing it. Keep the study in dialogue unless the user approves a specific write.
+Apply only the changes the user explicitly approves. Write approved law changes in the project's `.agents/raula/laws/`, creating it only when needed. When revising a bundled law, write the approved revision under the same filename so it becomes the project version. If the user wants the insight retained separately, agree on its destination and wording before writing it. Keep the study in dialogue unless the user approves a specific write.
 
 A law is a relationship to understand and a possibility to explore. The Laws of Making exists to enrich the possibilities of making.
