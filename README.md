@@ -31,4 +31,6 @@ Study, Make, and Review read project laws from `.agents/raula/laws/` and bundled
 
 > `$review` Review this tab. In particular, can a first-time user find how to change the month?
 
+- **Propose Law** — Turn an improvement to the bundled laws you've discussed into an upstream GitHub issue. Invoke `$propose-law` in Codex or `/raula:propose-law` in Claude Code when you're ready to submit the proposal.
+
 [MIT License](LICENSE)
