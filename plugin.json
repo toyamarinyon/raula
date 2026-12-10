@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "raula",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "license": "MIT",
   "description": "Create and modify artifacts with Raula’s Laws of Making and theme presets."
 }
